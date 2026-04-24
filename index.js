@@ -3,7 +3,7 @@ const mineflayer = require('mineflayer');
 const bot = mineflayer.createBot({
   host: 'donut-smp.net',  // IP server[citation:3]
   port: 25565,
-  username: 'IlTuoAccount',  // SOSTITUISCI CON LE TUE CREDENZIALI
+  username: 'FondBasil702237',  // SOSTITUISCI CON LE TUE CREDENZIALI
   auth: 'microsoft'        // o 'mojang' per account legacy
 });
 
